@@ -1,0 +1,6 @@
+set ANTHROPIC_API_KEY=
+set ANTHROPIC_AUTH_TOKEN=xxxxxxxx
+set ANTHROPIC_BASE_URL=https://llm.johnsonelectric.com
+set ANTHROPIC_MODEL=JE-CORPENG-gpt-5.5
+set CLAUDE_CODE_MAX_CONTEXT_TOKENS=200000
+claude
